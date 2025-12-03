@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GLOW Map with Sidebar + Audio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+   <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+   <script src="map.js" defer></script>
+  
+</head>
+<body>
+  <div id="container">
+    <div id="map"></div>
+    <a id="exit-btn" href="index.html">
+  ← Exit
+</a>
+    <div id="sidebar">
+      <h2 id="place-name"></h2>
+      <p id="artist"></p>
+      <img id="place-img" src="" alt="">
+      <p id="description"></p>
+      <a id="navigate-btn" href="#" target="_blank" class="button">Navigate to here</a>
+      <button id="been-here-btn" class="button">
+  ✓ I've been here!
+</button>
+       <div id="audio-wrap" style="margin-top:12px;">
+    <audio id="audio-guide" controls style="width:100%; display:block; margin-top:6px;"></audio>
+       </div>
+    </div>
+  </div>
+</body>
+</html>
